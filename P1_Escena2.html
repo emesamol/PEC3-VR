@@ -1,0 +1,36 @@
+<html>
+
+<head>
+    <script src="https://aframe.io/releases/0.6.1/aframe.min.js"></script>
+    <script>
+    document.addEventListener('click', function () {
+        document.querySelector('#video').play();
+    });
+    </script>
+    
+</head>
+
+<body>
+    <a-scene>
+        <a-assets>
+          <video id="video"  src="recursos/video22.mp4" autoplay loop="true" muted playsinline crossorigin="anonymous"> </video>
+        </a-assets> 
+
+        <a-videosphere src="#video"></a-videosphere>
+
+        <a-text value="Atento al trafico!" color="white" position="0 3 -4" align = "center" scale="2 2 1"></a-text>
+        <a-text value="Mira hacia delante!" color="red" position="0 3 4" align = "center" rotation= "0 180 0" scale="2 2 1"></a-text>
+        <a-camera>
+
+        <a-cursor color="#FFFFFF"> </a-cursor>
+
+        </a-camera>
+
+
+    </a-scene>
+
+
+</body>
+
+
+</html>
